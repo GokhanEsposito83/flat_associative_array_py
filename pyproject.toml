@@ -1,0 +1,14 @@
+[project]
+name = "flat-associative-array-py"
+version = "0.1.0"
+description = "Key-value map storing keys and values in paired lists, searched by binary search."
+requires-python = ">=3.10"
+dependencies = []
+readme = "README.md"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
